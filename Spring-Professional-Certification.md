@@ -41,7 +41,7 @@
      * [Spring-потрошитель 2](https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s)
 
 * **Articles/Notes**
-     * [Personal Notes](https://github.com/LinnykOleh/Spring/blob/master/Notes.md)
+     * [Personal Notes](https://github.com/bhargrah/Spring/blob/master/Notes.md)
      * [Official documenttation ](https://docs.spring.io/spring/docs/5.0.3.RELEASE)
      * [Core-Spring-5.0-Certification-Study-Guide](https://github.com/LinnykOleh/Spring/blob/master/Core-Spring-5.0-Certification-Study-Guide.pdf)
      * [Spring Framework Notes For Professionals](https://github.com/LinnykOleh/Spring/blob/master/SpringFrameworkNotesForProfessionals.pdf)
